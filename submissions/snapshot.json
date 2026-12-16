@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:51:37Z",
+  "generated_at": "2026-12-16T08:56:42Z",
   "installation_id": "72ddeef0-cf4f-4486-af51-4d3d352b00c2",
   "integrity_flags": [],
-  "log_head_hash": "ea069ac39353389c286ab9dee9fac0c01c66dc567ff8e8b694bbf3effcbb66e3",
-  "log_head_seq": 68,
-  "previous_commit": "db5abae07295f223f3bc502388fcf6c3aef67081",
-  "previous_snapshot_hash": "490ec532cf9e547c4963ee698d776998f2131a4d77c53370ec86ef3cb1167509",
+  "log_head_hash": "3f39396b4f84298df560f5bfc96cf388dd49560dfa39b1ffc9fad09c55c0ffc6",
+  "log_head_seq": 77,
+  "previous_commit": "a3d83f02a4ea8abdf4348a50f8d061c7bb60a29b",
+  "previous_snapshot_hash": "841d79a5925ea54302aa9079f4e6dcb780a0cb567da0cdd8ce5d444d346bf2b1",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "0368500b-e95d-4e1b-a3c2-c1e845e49347",
+  "snapshot_id": "d21e7771-e532-4c49-b05e-128e3021c186",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-16T06:09:28Z",
         "id": "independent_thinker"
+      },
+      {
+        "earned_at": "2026-12-16T08:51:57Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -422,7 +426,7 @@
           },
           {
             "activity_id": "m4-needs-sorted",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -459,7 +463,10 @@
         ],
         "activities_passed": 8,
         "activities_total": 11,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m4-binary-search"
       },
       {
@@ -677,7 +684,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 300
+    "xp_total": 301
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
